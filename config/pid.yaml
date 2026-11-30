@@ -1,0 +1,20 @@
+yon_pid:
+  ros__parameters:
+    use_sim_time: true
+    kp: 400.0
+    ki: 40.0
+    kd: 500.0
+    t0: 300.0
+    step_duration: 30.0
+
+hedef_pid:
+  ros__parameters:
+    use_sim_time: true
+    kp: 400.0
+    ki: 10.0
+    kd: 150.0
+    t_max: 400.0
+    k_dist: 35.0
+    reach_radius: 3.0
+    waypoints_x: [20.0, 45.0, 15.0]
+    waypoints_y: [20.0, 40.0, 50.0]
